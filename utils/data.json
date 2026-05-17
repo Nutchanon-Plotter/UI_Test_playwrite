@@ -1,0 +1,10 @@
+{
+    "baseUrl" : "http://automationexercise.com",
+    
+    "login":
+    {
+        "email": "testnaja234@example.com",
+        "password":"Test123",
+        "name":"testnaja"
+    }
+}

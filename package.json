@@ -1,0 +1,25 @@
+{
+  "name": "ui_test_playwrite",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nutchanon-Plotter/UI_Test_playwrite.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Nutchanon-Plotter/UI_Test_playwrite/issues"
+  },
+  "homepage": "https://github.com/Nutchanon-Plotter/UI_Test_playwrite#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.8.0"
+  }
+}
